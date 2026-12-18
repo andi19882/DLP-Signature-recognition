@@ -1,0 +1,15 @@
+data/
+models/
+ChiSig_data/
+outputs/
+logs/
+*.pt
+*.pth
+*.tar.gz
+*.zip
+*.parquet
+pairs.json
+__pycache__/
+*.pyc
+.venv/
+.env
