@@ -2,7 +2,12 @@
 
 [模型](scripts/model.py) · [训练](scripts/train.py) · [评测](scripts/chi_run.py) · [实验数据](metrics.json) · [网页代码](web/)
 
-## 本地演示
+## [在线演示](https://dlp-signature-andi19882.spiffy-iris-1437.chatgpt.site)
+
+可直接手写或选择照片，签名只在浏览器内处理。
+
+<details>
+<summary>本地运行</summary>
 
 将训练得到的权重放在 `models/E7.pt`，在仓库根目录运行后打开 [签名识别页面](http://127.0.0.1:5000/)。
 
@@ -10,6 +15,8 @@
 python -m pip install -r requirements.txt
 python web/app.py --ckpt models/E7.pt
 ```
+
+</details>
 
 ## 训练数据
 
