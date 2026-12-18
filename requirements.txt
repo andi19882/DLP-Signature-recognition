@@ -1,0 +1,10 @@
+torch==2.11.0
+numpy
+Pillow
+scipy
+pandas
+pyarrow
+opencv-python
+Flask
+matplotlib
+
